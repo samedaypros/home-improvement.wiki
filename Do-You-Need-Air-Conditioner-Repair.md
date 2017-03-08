@@ -1,0 +1,2 @@
+![Air Conditioner Repair](http://thumbnails-visually.netdna-ssl.com/do-you-need-air-conditioner-repair_58bfa485b9211_w1500.jpg)
+So, these were some easy tips and advice which you can use to save money. You can ask your [air conditioning repair service](http://www.samedaypros.com/air-conditioner-repair) to give you more such tips. Visit [samedaypros.com](http://www.samedaypros.com/)  to find the best air conditioning service pros in your area.
