@@ -1,0 +1,2 @@
+![good roof repair service](http://thumbnails-visually.netdna-ssl.com/a-complete-guide-for-roof-repair_58bfaed5b0067_w1500.jpg)
+So, keep these points in mind and go out confidently to choose the best to [hire a good roof repair service](http://www.samedaypros.com/roof-repair) for best results. Visit **samedaypros.com** to find some of the best roof repair contractors in your area. 
